@@ -1,0 +1,1287 @@
+[
+  {
+    "paper_id": "P001",
+    "title": "Frequency-Aware Continual Learning for Smart Contract Vulnerability Detection with Large Language Models",
+    "index_year": 2026,
+    "primary_domain": "安全与隐私",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "https://arxiv.org/abs/2608.19680"
+  },
+  {
+    "paper_id": "P003",
+    "title": "PrivTune: Efficient and Privacy-Preserving Fine-Tuning of Large Language Models via Device-Cloud Collaboration",
+    "index_year": 2026,
+    "primary_domain": "安全与隐私",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "大语言模型与智能体",
+      "边缘计算、网络与数字孪生"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "https://doi.org/10.1109/infocom59046.2026.11571688"
+  },
+  {
+    "paper_id": "P010",
+    "title": "Anti-Confounding Hashing: Enhancing Radiological Image Retrieval via Debiased Weighting and Counterfactual Reasoning",
+    "index_year": 2025,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "推荐、搜索与个性化",
+      "生物医学AI"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://doi.org/10.1109/tnnls.2025.3526760"
+  },
+  {
+    "paper_id": "P011",
+    "title": "Private Sample Alignment for Vertical Federated Learning: An Efficient and Reliable Realization",
+    "index_year": 2025,
+    "primary_domain": "安全与隐私",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://doi.org/10.1109/tifs.2025.3555794"
+  },
+  {
+    "paper_id": "P013",
+    "title": "VizardFL: Enabling Private Participation in Federated Learning Systems",
+    "index_year": 2024,
+    "primary_domain": "安全与隐私",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://doi.org/10.1007/978-981-96-0567-5_18"
+  },
+  {
+    "paper_id": "P014",
+    "title": "ERL-MR: Harnessing the Power of Euler Feature Representations for Balanced Multi-modal Learning",
+    "index_year": 2024,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "https://doi.org/10.1145/3664647.3681215"
+  },
+  {
+    "paper_id": "P015",
+    "title": "Arondight: Red Teaming Large Vision Language Models with Auto-generated Multi-modal Jailbreak Prompts",
+    "index_year": 2024,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "https://doi.org/10.1145/3664647.3681379"
+  },
+  {
+    "paper_id": "P021",
+    "title": "Cross-Region Feature Reformer With Semantic Preservation for Adversarial Malware Detection",
+    "index_year": 2026,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://cyber.cs.cityu.edu.hk/en/publication/index.html"
+  },
+  {
+    "paper_id": "P028",
+    "title": "SPG: Ensuring Structural Privacy in Secure Graph Learning",
+    "index_year": 2025,
+    "primary_domain": "安全与隐私",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://cyber.cs.cityu.edu.hk/en/publication/index.html"
+  },
+  {
+    "paper_id": "P029",
+    "title": "Robust Adversarial Defenses in Federated Learning: Exploring the Impact of Data Heterogeneity",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://cyber.cs.cityu.edu.hk/en/publication/index.html"
+  },
+  {
+    "paper_id": "P031",
+    "title": "Revisiting Adversarial Patch Defenses on Object Detectors: Unified Evaluation, Large-Scale Dataset, and New Insights",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "视觉、图形与三维场景"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://cyber.cs.cityu.edu.hk/en/publication/index.html"
+  },
+  {
+    "paper_id": "P033",
+    "title": "LiveVal: Real-time and Trajectory-based Data Valuation via Adaptive Reference Points",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://cyber.cs.cityu.edu.hk/en/publication/index.html"
+  },
+  {
+    "paper_id": "P034",
+    "title": "LVLM-FDA: Protecting Large Vision-Language Models via Fast Detection of Malicious Attempts",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://cyber.cs.cityu.edu.hk/en/publication/index.html"
+  },
+  {
+    "paper_id": "P035",
+    "title": "LMEraser: Large Model Unlearning via Adaptive Prompt Tuning",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://cyber.cs.cityu.edu.hk/en/publication/index.html"
+  },
+  {
+    "paper_id": "P036",
+    "title": "JBShield: Defending Large Language Models from Jailbreak Attacks through Activated Concept Analysis and Manipulation",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "https://cyber.cs.cityu.edu.hk/en/publication/index.html"
+  },
+  {
+    "paper_id": "P039",
+    "title": "FedMobile: Enabling Knowledge Contribution-aware Multi-modal Federated Learning with Incomplete Modalities",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "边缘计算、网络与数字孪生"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://cyber.cs.cityu.edu.hk/en/publication/index.html"
+  },
+  {
+    "paper_id": "P043",
+    "title": "D3: Training-Free AI-Generated Video Detection Using Second-Order Features",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "视觉、图形与三维场景"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://cyber.cs.cityu.edu.hk/en/publication/index.html"
+  },
+  {
+    "paper_id": "P044",
+    "title": "CALM: Curiosity-Driven Auditing for Large Language Models",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "https://cyber.cs.cityu.edu.hk/en/publication/index.html"
+  },
+  {
+    "paper_id": "P046",
+    "title": "ALERT: Machine Learning-Enhanced Risk Estimation for Databases Supporting Encrypted Queries",
+    "index_year": 2025,
+    "primary_domain": "安全与隐私",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://cyber.cs.cityu.edu.hk/en/publication/index.html"
+  },
+  {
+    "paper_id": "P048",
+    "title": "Intellectual Property Protection of Diffusion Models via the Watermark Diffusion Process",
+    "index_year": 2024,
+    "primary_domain": "安全与隐私",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "视觉、图形与三维场景"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://cyber.cs.cityu.edu.hk/en/publication/index.html"
+  },
+  {
+    "paper_id": "P049",
+    "title": "No-Box Universal Adversarial Perturbations Against Image Classifiers via Artificial Textures",
+    "index_year": 2024,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "视觉、图形与三维场景"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://cyber.cs.cityu.edu.hk/en/publication/index.html"
+  },
+  {
+    "paper_id": "P052",
+    "title": "DEFUSE: Generalizable Backdoor Defense for Self-Supervised Encoders with Generative Priors",
+    "index_year": 2026,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "视觉、图形与三维场景"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "https://arxiv.org/abs/2608.25851v1"
+  },
+  {
+    "paper_id": "P053",
+    "title": "Robust Bimanual Vision-Language-Action Models via Embarrassingly Simple Modality Masking",
+    "index_year": 2026,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2608.22419v1"
+  },
+  {
+    "paper_id": "P055",
+    "title": "The Platonic Defense: Backdoor Defense for Self-Supervised Encoders in the Era of Large Scale Pre-training",
+    "index_year": 2026,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "视觉、图形与三维场景"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2606.29451v1"
+  },
+  {
+    "paper_id": "P057",
+    "title": "Retrieval-Augmented Linguistic Calibration",
+    "index_year": 2026,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2605.19344v2"
+  },
+  {
+    "paper_id": "P060",
+    "title": "Confidence Calibration under Ambiguous Ground Truth",
+    "index_year": 2026,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "生物医学AI"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "https://arxiv.org/abs/2603.22879v1"
+  },
+  {
+    "paper_id": "P061",
+    "title": "PA-Attack: Guiding Gray-Box Attacks on LVLM Vision Encoders with Prototypes and Attention",
+    "index_year": 2026,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2602.19418v1"
+  },
+  {
+    "paper_id": "P062",
+    "title": "Rethinking Frequency Modeling: Tail-Aware Dynamic Adversarial Training for Long-Tailed Robustness",
+    "index_year": 2026,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://scholars.cityu.edu.hk/en/publications/rethinking-frequency-modeling-tail-aware-dynamic-adversarial-trai/"
+  },
+  {
+    "paper_id": "P063",
+    "title": "Diversifying Counterattacks: Orthogonal Exploration for Robust CLIP Inference",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "视觉、图形与三维场景"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2511.09064v1"
+  },
+  {
+    "paper_id": "P064",
+    "title": "Revisiting Adversarial Training under Hyperspectral Image",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2510.01014v2"
+  },
+  {
+    "paper_id": "P065",
+    "title": "Can Large Language Models Express Uncertainty Like Human?",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2509.24202v1"
+  },
+  {
+    "paper_id": "P068",
+    "title": "Backdooring Self-Supervised Contrastive Learning by Noisy Alignment",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "视觉、图形与三维场景"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2508.14015v1"
+  },
+  {
+    "paper_id": "P069",
+    "title": "WATS: Calibrating Graph Neural Networks with Wavelet-Aware Temperature Scaling",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2506.23782v2"
+  },
+  {
+    "paper_id": "P070",
+    "title": "Sample Margin-Aware Recalibration of Temperature Scaling",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2506.23492v2"
+  },
+  {
+    "paper_id": "P071",
+    "title": "Revisiting Uncertainty Estimation and Calibration of Large Language Models",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2505.23854v1"
+  },
+  {
+    "paper_id": "P072",
+    "title": "VEAttack: Downstream-agnostic Vision Encoder Attack against Large Vision Language Models",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2505.17440v2"
+  },
+  {
+    "paper_id": "P073",
+    "title": "A Survey on Small Sample Imbalance Problem: Metrics, Feature Analysis, and Solutions",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2504.14800v1"
+  },
+  {
+    "paper_id": "P074",
+    "title": "Beyond One-Hot Labels: Semantic Mixing for Model Calibration",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2504.13548v2"
+  },
+  {
+    "paper_id": "P075",
+    "title": "Uncertainty Weighted Gradients for Model Calibration",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2503.22725v1"
+  },
+  {
+    "paper_id": "P076",
+    "title": "Survey of Adversarial Robustness in Multimodal Large Language Models",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2503.13962v1"
+  },
+  {
+    "paper_id": "P077",
+    "title": "Mitigating Object Hallucinations in Large Vision-Language Models via Attention Calibration",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2502.01969v2"
+  },
+  {
+    "paper_id": "P079",
+    "title": "Improving fast adversarial training paradigm: An example taxonomy perspective",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2408.03944v2"
+  },
+  {
+    "paper_id": "P080",
+    "title": "Gradient Perturbation Guidance for Boosting Sparse Adversarial Attack Transferability",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "视觉、图形与三维场景"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://scholars.cityu.edu.hk/en/publications/gradient-perturbation-guidance-for-boosting-sparse-adversarial-at/"
+  },
+  {
+    "paper_id": "P082",
+    "title": "Efficient Image-to-Image Diffusion Classifier for Adversarial Robustness",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "视觉、图形与三维场景"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2408.08502v2"
+  },
+  {
+    "paper_id": "P083",
+    "title": "Divide and conquer: Frequency-aware contrastive adversarial training for robust point cloud classification",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://scholars.cityu.edu.hk/en/publications/divide-and-conquer-frequency-aware-contrastive-adversarial-traini/"
+  },
+  {
+    "paper_id": "P084",
+    "title": "Adversarially Robust Neural Architectures",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2009.00902v2"
+  },
+  {
+    "paper_id": "P085",
+    "title": "Adversarial Robustness via Deformable Convolution with Stochasticity",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://proceedings.mlr.press/v267/ma25h.html"
+  },
+  {
+    "paper_id": "P087",
+    "title": "Diffusion Attribution Score: Evaluating Training Data Influence in Diffusion Models",
+    "index_year": 2024,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2410.18639v4"
+  },
+  {
+    "paper_id": "P088",
+    "title": "Feature Clipping for Uncertainty Calibration",
+    "index_year": 2024,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2410.19796v1"
+  },
+  {
+    "paper_id": "P089",
+    "title": "Consistency Calibration: Improving Uncertainty Calibration via Consistency among Perturbed Neighbors",
+    "index_year": 2024,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2410.12295v1"
+  },
+  {
+    "paper_id": "P090",
+    "title": "Improving Fast Adversarial Training via Self-Knowledge Guidance",
+    "index_year": 2024,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2409.17589v1"
+  },
+  {
+    "paper_id": "P093",
+    "title": "Fair Submodular Maximization over a Knapsack Constraint",
+    "index_year": 2025,
+    "primary_domain": "算法、优化与决策控制",
+    "related_domains": [
+      "可信机器学习",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "https://doi.org/10.24963/ijcai.2025/438"
+  },
+  {
+    "paper_id": "P108",
+    "title": "MDeRainNet: An Efficient Macro-pixel Image Rain Removal Network",
+    "index_year": 2026,
+    "primary_domain": "视觉、图形与三维场景",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://www.cs.cityu.edu.hk/~rynson/publications.html"
+  },
+  {
+    "paper_id": "P136",
+    "title": "Phishing the Phishers with SpecularNet: Hierarchical Graph Autoencoding for Reference-Free Web Phishing Detection",
+    "index_year": 2026,
+    "primary_domain": "安全与隐私",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "http://arxiv.org/abs/2603.01874"
+  },
+  {
+    "paper_id": "P137",
+    "title": "Do We Really Need Reference-Based Phishing Detection? Unleashing the Power of GNN",
+    "index_year": 2025,
+    "primary_domain": "安全与隐私",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://doi.org/10.23919/tma66427.2025.11096997"
+  },
+  {
+    "paper_id": "P140",
+    "title": "PHISHGRAPH - When HTML Graph Simplicity Outsmarts Deep and Reference-Based Phishing Detectors",
+    "index_year": 2026,
+    "primary_domain": "安全与隐私",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://doi.org/10.1109/noms69089.2026.11668365"
+  },
+  {
+    "paper_id": "P143",
+    "title": "Packet Loss in Real-Time Communications: Can ML Tame Its Unpredictable Nature?",
+    "index_year": 2025,
+    "primary_domain": "边缘计算、网络与数字孪生",
+    "related_domains": [
+      "可信机器学习",
+      "边缘计算、网络与数字孪生",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://doi.org/10.1109/tnsm.2024.3442616"
+  },
+  {
+    "paper_id": "P211",
+    "title": "GeoArena: Evaluating Open-World Geographic Reasoning in Large Vision-Language Models",
+    "index_year": 2026,
+    "primary_domain": "视觉、图形与三维场景",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P214",
+    "title": "Select Before Use: On the Importance of Reference Model Selection in Preference Alignment",
+    "index_year": 2026,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P215",
+    "title": "Logic Jailbreak: Efficiently Unlocking LLM Safety Restrictions Through Formal Logical Expression",
+    "index_year": 2026,
+    "primary_domain": "安全与隐私",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P221",
+    "title": "Can LLMs Hear the Dogwhistle?",
+    "index_year": 2026,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P225",
+    "title": "Improving Interpretability of Cognitive Diagnosis Models with LLM-based Semantic Augmentation",
+    "index_year": 2026,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P230",
+    "title": "When Safety Collides: Resolving Multi-Category Harmful Conflicts in Text-to-Image Diffusion via Adaptive Safety Guidance",
+    "index_year": 2026,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "视觉、图形与三维场景"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P237",
+    "title": "Fair Decision Utility in Human-AI Collaboration: Interpretable Confidence Adjustment for Humans with Cognitive Disparities",
+    "index_year": 2026,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P240",
+    "title": "Generating Compressed Counterfactual Hard Negative Samples for Graph Contrastive Learning",
+    "index_year": 2026,
+    "primary_domain": "算法、优化与决策控制",
+    "related_domains": [
+      "可信机器学习",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P245",
+    "title": "Detecting Miscitation on the Scholarly Web through LLM-Augmented Text-Rich Graph Learning",
+    "index_year": 2026,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P263",
+    "title": "Towards Propagation-aware Representation Learning for Supervised Social Media Graph Analytics",
+    "index_year": 2025,
+    "primary_domain": "算法、优化与决策控制",
+    "related_domains": [
+      "可信机器学习",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P271",
+    "title": "Causality-aware Graph Aggregation Weight Estimator for Popularity Debiasing in Top-K Recommendation",
+    "index_year": 2025,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "可信机器学习",
+      "推荐、搜索与个性化",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P274",
+    "title": "ECKGBench: Benchmarking Large Language Models in E-commerce Leveraging Knowledge Graph",
+    "index_year": 2025,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "可信机器学习",
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P275",
+    "title": "Tackling Data Heterogeneity in Federated Time Series Forecasting",
+    "index_year": 2025,
+    "primary_domain": "边缘计算、网络与数字孪生",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "边缘计算、网络与数字孪生"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P276",
+    "title": "Mitigating Stereotypes in Text-to-Image Generation: A Novel Perspective of Selective Neural Suppression",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P277",
+    "title": "Agent4Ranking: Semantic Robust Ranking via Personalized Query Rewriting Using Multi-agent LLM",
+    "index_year": 2025,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "可信机器学习",
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P279",
+    "title": "Stepwise Reasoning Error Disruption Attack of LLMs",
+    "index_year": 2025,
+    "primary_domain": "安全与隐私",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P280",
+    "title": "LLMs Trust Humans More, That’s a Problem! Unveiling and Mitigating the Authority Bias in Retrieval-Augmented Generation",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P284",
+    "title": "The Elephant in the Room: Exploring the Role of Neutral Words in Language Model Group-Agnostic Debiasing",
+    "index_year": 2025,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P304",
+    "title": "ZeroED: Hybrid Zero-Shot Error Detection with Large Language Model Reasoning",
+    "index_year": 2025,
+    "primary_domain": "算法、优化与决策控制",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体",
+      "算法、优化与决策控制"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P306",
+    "title": "Dual Test-time Training for Out-of-distribution Recommender System",
+    "index_year": 2025,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "可信机器学习",
+      "推荐、搜索与个性化"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P308",
+    "title": "LLM4Rerank: LLM-based Auto-Reranking Framework for Recommendations",
+    "index_year": 2025,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "可信机器学习",
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P320",
+    "title": "A Contrastive Pretrain Model with Prompt Tuning for Multi-center Medication Recommendation",
+    "index_year": 2025,
+    "primary_domain": "生物医学AI",
+    "related_domains": [
+      "可信机器学习",
+      "推荐、搜索与个性化",
+      "生物医学AI"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P323",
+    "title": "Association of Objects May Engender Stereotypes: Mitigating Association-Engendered Stereotypes in Text-to-Image Generation",
+    "index_year": 2024,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P324",
+    "title": "Does Egalitarian Fairness Lead to Instability? The Fairness Bounds in Stable Federated Learning Under Altruistic Behaviors",
+    "index_year": 2024,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "安全与隐私",
+      "可信机器学习"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P325",
+    "title": "Seeing is NOT Always Believing! Unveiling the True Symmetric Moral Consistency of Large Language Models",
+    "index_year": 2024,
+    "primary_domain": "可信机器学习",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P327",
+    "title": "Mitigating Hallucinations of Large Language Models in Medical Domain via Contrastive Decoding",
+    "index_year": 2024,
+    "primary_domain": "生物医学AI",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体",
+      "生物医学AI"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P333",
+    "title": "LLM4MSR: An Effective Efficient Interpretable LLM-Enhanced Paradigm for Multi-Scenario Recommendation",
+    "index_year": 2024,
+    "primary_domain": "推荐、搜索与个性化",
+    "related_domains": [
+      "可信机器学习",
+      "推荐、搜索与个性化",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P335",
+    "title": "Editing Factual Knowledge and Explanatory Ability of Medical Large Language Models",
+    "index_year": 2024,
+    "primary_domain": "生物医学AI",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体",
+      "生物医学AI"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P338",
+    "title": "Multi-turn Classroom Dialogue Dataset: Assessing Student Performance from One-on-one Conversations",
+    "index_year": 2024,
+    "primary_domain": "大语言模型与智能体",
+    "related_domains": [
+      "可信机器学习",
+      "大语言模型与智能体"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://zhaoxyai.github.io/publications.html"
+  },
+  {
+    "paper_id": "P341",
+    "title": "Multi-Hop Diffusion-Wavelet Semantic Learning for Zero-Shot Circrna-Mirna Interaction Prediction",
+    "index_year": 2026,
+    "primary_domain": "生物医学AI",
+    "related_domains": [
+      "可信机器学习",
+      "生物医学AI"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://doi.org/10.1145/3770855.3818892"
+  },
+  {
+    "paper_id": "P342",
+    "title": "Functionally Guided Graph Learning for Robust Cross-Patient Cell-Type Annotation in Single-Cell RNA Sequencing",
+    "index_year": 2026,
+    "primary_domain": "生物医学AI",
+    "related_domains": [
+      "可信机器学习",
+      "生物医学AI"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://doi.org/10.1021/acs.jcim.6c01857"
+  },
+  {
+    "paper_id": "P343",
+    "title": "scALGSL: Active Learning and Graph Structure Learning for Cell Type Annotation From Single-Cell RNA-Seq Data",
+    "index_year": 2026,
+    "primary_domain": "生物医学AI",
+    "related_domains": [
+      "可信机器学习",
+      "生物医学AI"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://doi.org/10.1109/tcbbio.2026.3693722"
+  },
+  {
+    "paper_id": "P346",
+    "title": "Dual-Channel Learning Framework for Zero-Shot CircRNA-miRNA Interaction Prediction via State Space Modeling",
+    "index_year": 2026,
+    "primary_domain": "生物医学AI",
+    "related_domains": [
+      "可信机器学习",
+      "生物医学AI"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://doi.org/10.1609/aaai.v40i2.37098"
+  },
+  {
+    "paper_id": "P347",
+    "title": "scGraphPilot: Functionally Guided Graph Transfer for Robust Cross-Patient Cell Type Annotation",
+    "index_year": 2026,
+    "primary_domain": "生物医学AI",
+    "related_domains": [
+      "可信机器学习",
+      "生物医学AI"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://doi.org/10.1145/3809986.3810021"
+  },
+  {
+    "paper_id": "P349",
+    "title": "TIME: A Taylor-Inspired Mixed-Effects Model for IDH Prediction",
+    "index_year": 2026,
+    "primary_domain": "生物医学AI",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "生物医学AI"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://doi.org/10.1109/tbme.2026.3693918"
+  },
+  {
+    "paper_id": "P351",
+    "title": "ScGraphTrans: Pathway-Guided Graph Learning and Domain Adaptation for Cell Type Annotation in Single-Cell RNA-seq",
+    "index_year": 2026,
+    "primary_domain": "生物医学AI",
+    "related_domains": [
+      "可信机器学习",
+      "生物医学AI"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://doi.org/10.1109/tcbbio.2026.3733126"
+  },
+  {
+    "paper_id": "P353",
+    "title": "scGSDR: Harnessing gene semantics for single-cell pharmacological profiling",
+    "index_year": 2025,
+    "primary_domain": "生物医学AI",
+    "related_domains": [
+      "可信机器学习",
+      "生物医学AI"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://doi.org/10.1038/s42003-025-08788-0"
+  },
+  {
+    "paper_id": "P354",
+    "title": "scKAN: interpretable single-cell analysis for cell-type-specific gene discovery and drug repurposing via Kolmogorov-Arnold networks",
+    "index_year": 2025,
+    "primary_domain": "生物医学AI",
+    "related_domains": [
+      "可信机器学习",
+      "生物医学AI"
+    ],
+    "evidence_level": "fulltext",
+    "source_url": "https://doi.org/10.1186/s13059-025-03779-0"
+  },
+  {
+    "paper_id": "P355",
+    "title": "scExGraph: Explainable graph neural network for predicting tumor environment components with single-cell sequencing data",
+    "index_year": 2025,
+    "primary_domain": "生物医学AI",
+    "related_domains": [
+      "可信机器学习",
+      "生物医学AI"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://doi.org/10.1016/j.knosys.2025.114416"
+  },
+  {
+    "paper_id": "P356",
+    "title": "scProGraph: A Cell Bagging Strategy for Cell Type Annotation With Gene Interaction-Aware Explainability",
+    "index_year": 2025,
+    "primary_domain": "生物医学AI",
+    "related_domains": [
+      "可信机器学习",
+      "生物医学AI"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://doi.org/10.1109/tbdata.2025.3604169"
+  },
+  {
+    "paper_id": "P358",
+    "title": "CausalMixNet: A mixed-attention framework for causal intervention in robust medical image diagnosis",
+    "index_year": 2025,
+    "primary_domain": "生物医学AI",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "生物医学AI"
+    ],
+    "evidence_level": "title",
+    "source_url": "https://doi.org/10.1016/j.media.2025.103581"
+  },
+  {
+    "paper_id": "P360",
+    "title": "Graph Structure Learning for Tumor Microenvironment with Cell Type Annotation from non-spatial scRNA-seq data",
+    "index_year": 2025,
+    "primary_domain": "生物医学AI",
+    "related_domains": [
+      "可信机器学习",
+      "生物医学AI"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "http://arxiv.org/abs/2502.02629"
+  },
+  {
+    "paper_id": "P361",
+    "title": "Consensus representation of multiple cell–cell graphs from gene signaling pathways for cell type annotation",
+    "index_year": 2025,
+    "primary_domain": "生物医学AI",
+    "related_domains": [
+      "可信机器学习",
+      "生物医学AI"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://doi.org/10.1186/s12915-025-02128-8"
+  },
+  {
+    "paper_id": "P364",
+    "title": "Mixed Prototype Correction for Causal Inference in Medical Image Classification",
+    "index_year": 2024,
+    "primary_domain": "生物医学AI",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "生物医学AI"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://doi.org/10.1145/3664647.3681395"
+  },
+  {
+    "paper_id": "P365",
+    "title": "Better Eyes, Better Thoughts: Why Vision Chain-of-Thought Fails in Medicine",
+    "index_year": 2026,
+    "primary_domain": "生物医学AI",
+    "related_domains": [
+      "可信机器学习",
+      "视觉、图形与三维场景",
+      "大语言模型与智能体",
+      "生物医学AI"
+    ],
+    "evidence_level": "abstract",
+    "source_url": "https://arxiv.org/abs/2603.06665"
+  }
+]
